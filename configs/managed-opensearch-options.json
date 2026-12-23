@@ -1,0 +1,13 @@
+{
+  "engine": "opensearch",
+  "version": "3.8",
+  "region": "ap-south-1",
+  "instance_type": "m7g.large",
+  "storage": {
+    "type": "gp3",
+    "size_gb": 100,
+    "iops": 3000,
+    "throughput_mbps": 125
+  },
+  "backups": false
+}

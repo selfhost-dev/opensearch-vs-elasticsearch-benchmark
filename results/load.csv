@@ -1,0 +1,16 @@
+run,label,profile,refresh,docs,bulk_size,workers,bulk_seconds,seconds,docs_per_second,rejected,errors,gc_ms,breakers_tripped,store_before_merge,segments_before_merge,merge_seconds,store_after_merge,segments_after_merge
+es8-template,es8,template,-1,10000000,1000,4,142.1,142.6,70109,0,[],2702,0,,,,,
+es8-template,es8,template,default,10000000,1000,4,141.7,141.9,70458,0,[],3019,0,707592721,20,27.1,720066332,1
+es8-template3g,es8,template3g,-1,10000000,1000,4,137.3,140.1,71398,0,[],925,0,,,,,
+es8-template3g,es8,template3g,default,10000000,1000,4,129.3,130.0,76900,0,[],767,0,698462189,30,25.3,723872700,1
+es9-matched-repeat,es9,matched,-1,10000000,1000,4,124.6,124.7,80206,0,[],884,0,,,,,
+es9-matched-repeat,es9,matched,default,10000000,1000,4,123.7,123.8,80768,0,[],261,0,806961027,55,27.1,709283004,1
+es9-matched,es9,matched,-1,10000000,1000,4,139.4,142.3,70275,0,[],881,0,,,,,
+es9-matched,es9,matched,default,10000000,1000,4,129.0,129.2,77426,0,[],233,0,812295084,24,27.4,709653215,1
+es9-oob,es9,oob,default,10000000,1000,4,141.0,143.5,69664,0,[],1228,0,686613409,24,24.2,716350615,1
+es9-oob,es9,oob,-1,10000000,1000,4,131.5,132.3,75584,0,[],896,0,,,,,
+es9-oob,es9,oob,default,10000000,1000,4,127.1,127.1,78659,0,[],621,0,692183797,24,27.1,720322622,1
+os-matched,os,matched,-1,10000000,1000,4,130.9,134.1,74576,0,[],975,0,,,,,
+os-matched,os,matched,default,10000000,1000,4,137.2,137.3,72858,0,[],652,0,788501258,6,18.1,704493989,1
+os-oob,os,oob,-1,10000000,1000,4,130.9,134.1,74593,0,[],1244,0,,,,,
+os-oob,os,oob,default,10000000,1000,4,130.2,133.4,74942,0,[],758,0,683801366,8,235.5,712014251,1

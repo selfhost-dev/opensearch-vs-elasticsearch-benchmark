@@ -1,0 +1,44 @@
+{
+  "logs": {
+    "settings": {
+      "index.number_of_replicas": "1",
+      "index.number_of_shards": "1",
+      "index.provided_name": "logs",
+      "index.routing.allocation.include._tier_preference": "data_content",
+      "index.version.created": "9127000"
+    },
+    "defaults": {
+      "index.codec": "default",
+      "index.fast_refresh": "false",
+      "index.max_refresh_listeners": "1000",
+      "index.mode": "standard",
+      "index.refresh_interval": "1s",
+      "index.search.idle.after": "30s",
+      "index.store.stats_refresh_interval": "10s",
+      "index.time_series.es87tsdb_codec.enabled": "true",
+      "index.time_series.es95_codec.enabled": "false",
+      "index.translog.durability": "REQUEST"
+    }
+  },
+  "vectors": {
+    "settings": {
+      "index.number_of_replicas": "0",
+      "index.number_of_shards": "1",
+      "index.provided_name": "vectors",
+      "index.routing.allocation.include._tier_preference": "data_content",
+      "index.version.created": "9127000"
+    },
+    "defaults": {
+      "index.codec": "default",
+      "index.fast_refresh": "false",
+      "index.max_refresh_listeners": "1000",
+      "index.mode": "standard",
+      "index.refresh_interval": "1s",
+      "index.search.idle.after": "30s",
+      "index.store.stats_refresh_interval": "10s",
+      "index.time_series.es87tsdb_codec.enabled": "true",
+      "index.time_series.es95_codec.enabled": "false",
+      "index.translog.durability": "REQUEST"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+run,label,profile,docs,load_seconds,merge_seconds,store_bytes,segments,recall_at_10,mapping
+es8-template,es8,template,100000,47.4,75.2,1000516537,1,0.6772,"{'properties': {'v': {'type': 'dense_vector', 'dims': 768, 'index': True, 'similarity': 'cosine', 'index_options': {'type': 'int8_hnsw', 'm': 16, 'ef_construction': 100}}}}"
+es8-template3g,es8,template3g,100000,48.3,71.5,1000467116,1,0.6742,"{'properties': {'v': {'type': 'dense_vector', 'dims': 768, 'index': True, 'similarity': 'cosine', 'index_options': {'type': 'int8_hnsw', 'm': 16, 'ef_construction': 100}}}}"
+es9-matched,es9,matched,100000,44.1,36.2,312142241,1,0.9612,"{'properties': {'v': {'type': 'dense_vector', 'dims': 768, 'index': True, 'similarity': 'cosine', 'index_options': {'type': 'hnsw', 'm': 16, 'ef_construction': 100}}}}"
+es9-oob,es9,oob,100000,46.1,13.0,323097317,1,0.8674,"{'properties': {'v': {'type': 'dense_vector', 'dims': 768, 'index': True, 'similarity': 'cosine', 'index_options': {'type': 'bbq_hnsw', 'm': 16, 'ef_construction': 100, 'rescore_vector': {'oversample': 3.0}}}}}"
+os-matched,os,matched,100000,50.6,55.2,312191748,1,0.9719,"{'properties': {'v': {'type': 'knn_vector', 'dimension': 768, 'method': {'engine': 'lucene', 'space_type': 'cosinesimil', 'name': 'hnsw', 'parameters': {'ef_construction': 100, 'm': 16}}, 'space_type': 'cosinesimil'}}}"
+os-oob,os,oob,100000,55.7,98.3,630996834,1,0.9752,"{'properties': {'v': {'type': 'knn_vector', 'dimension': 768, 'space_type': 'cosinesimil'}}}"

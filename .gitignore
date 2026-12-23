@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+v/
+*.env
+.env*
+*.pem
+*.key
+*.parquet
+*.npy
+*.json.bz2
+bulk.bin
+/scripts/out-*.jsonl
+*.part
+*.crt
